@@ -522,6 +522,9 @@ form small { font-family: var(--mono); font-size: 14px; color: var(--muted); }
 .legal li > ul { margin-top: 6px; }
 .legal h3 { font-size: 18px; margin: 24px 0 8px; }
 .legal strong { color: var(--text); font-weight: 500; }
+/* Las anclas (#prospeccion, #clientes...) no quedan tapadas por la cabecera fija de 64px */
+.legal [id] { scroll-margin-top: 80px; }
+.legal .indice { margin-top: 18px; }
 .legal .tabla { overflow-x: auto; margin-top: 12px; border: 1px solid var(--line); border-radius: 12px; }
 .legal table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px; }
 .legal th, .legal td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--muted); }

@@ -6,7 +6,7 @@ Fuentes: `docs/hitos/H31.md`, `H33.md`, `H34.md`, `H18-privacidad.md`, `docs/SPE
 
 ## 1. TODO(hugo) del texto
 
-Cada uno está en el texto, en su sitio, con la marca TODO(hugo).
+Cada uno está en el texto, en su sitio, con la marca TODO(hugo), igual en `privacidad.html` y en `docs/politica-privacidad.md`. La prueba `servidor/test/privacidad.test.js` comprueba que los dos dicen lo mismo, que tienen todas las anclas y que no llevan rayas (`npm test` desde `servidor/`). Antes de publicar, busca «TODO(hugo)» en `privacidad.html`: no debe quedar ninguno.
 
 | # | Dónde | Qué falta | Por qué no sale de los repos |
 |---|---|---|---|
