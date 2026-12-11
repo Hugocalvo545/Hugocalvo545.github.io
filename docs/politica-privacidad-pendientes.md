@@ -41,7 +41,21 @@ Cada uno está en el texto, en su sitio, con la marca TODO(hugo), igual en `priv
 - **Los formularios de la web siguen apagados** (`formularios.activos: false`). El apartado #contacto ya los cubre.
 - **H33 y H34 no están fusionados** en marketing-ops. Los plazos y los datos salen de sus ramas.
 
-## 4. Otras cosas que he visto
+## 4. URLs de las anclas para marketing-ops
+
+| Ancla | URL | Dónde va |
+|---|---|---|
+| #prospeccion | https://hugocalvo.dev/privacidad.html#prospeccion | `origin_notice` de la marca `hugocalvo` (H31, como la 0091 de GEOPilot) |
+| #clientes | https://hugocalvo.dev/privacidad.html#clientes | `route.orders.privacy_url` (H34, 0125) |
+| #visitas | https://hugocalvo.dev/privacidad.html#visitas | La hoja de la visita o la demo, si se enlaza |
+| #busquedas | https://hugocalvo.dev/privacidad.html#busquedas | La respuesta preparada de «Gente que pide ayuda», si se enlaza |
+| #contacto | https://hugocalvo.dev/privacidad.html#contacto | `formularios.privacidad_url` de `assets/data/servicios.json` |
+| #auditoria | https://hugocalvo.dev/privacidad.html#auditoria | La página de pago o los datos públicos de Stripe |
+| #derechos | https://hugocalvo.dev/privacidad.html#derechos | Respuestas a quien pregunta por sus datos |
+
+Todas funcionan solo cuando `privacidad.html` esté publicada en hugocalvo.dev.
+
+## 5. Otras cosas que he visto
 
 - **El correo de contacto de la web:** `index.html` y `servidor/README.md` (`MAIL_TO`) siguen con la dirección de Gmail. La política da hugo@hugocalvo.dev para los derechos. No lo he cambiado: no es parte del encargo.
 - **El aviso legal** (`aviso-legal.html`) probablemente tiene el NIF y el domicilio de antes. Si cambian, hay que cambiarlos también allí.
