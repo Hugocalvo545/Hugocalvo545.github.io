@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Última actualización: TODO(hugo): fecha de publicación.
+Última actualización: 13 de diciembre de 2026
 
 Aquí explico qué datos personales trato, para qué, con qué base legal, cuánto tiempo los guardo, con quién los comparto y cómo puedes ejercer tus derechos. Cada actividad tiene su apartado:
 

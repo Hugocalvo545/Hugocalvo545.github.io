@@ -61,6 +61,12 @@ test("los mismos TODO(hugo) en los dos", () => {
   assert.equal(cuenta(html), cuenta(md));
 });
 
+test("la fecha de última actualización es una fecha real, sin TODO", () => {
+  const fecha = "Última actualización: 13 de diciembre de 2026";
+  assert.ok(html.includes(`<p class="fecha">${fecha}</p>`), "HTML: fecha de publicación");
+  assert.match(md, new RegExp(`^${fecha}\\r?$`, "m"), "Markdown: fecha de publicación");
+});
+
 function textoDeHtml(fragmento) {
   return fragmento
     .replace(/<p class="eyebrow">[\s\S]*?<\/p>/, "")
